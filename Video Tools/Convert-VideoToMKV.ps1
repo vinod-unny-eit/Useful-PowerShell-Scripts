@@ -150,7 +150,6 @@ foreach ($file in $files) {
 
             if ($outTimeLine) {
                 $rawCurrent = $outTimeLine.Split("=")[1]
-                $current_ms = 0
 		        $current_s = [TimeSpan]::Parse($rawCurrent).TotalSeconds	# Get time in seconds
 
                 # Clamp current time
